@@ -1,0 +1,58 @@
+$ pwd
+/Users/mac/Downloads/linux-command-line-mastery
+
+$ cd ~/linux-lab && pwd
+/Users/mac/linux-lab
+
+$ mkdir -p ~/linux-lab/projects/web/css ~/linux-lab/projects/web/js
+
+$ cd ~/linux-lab/projects/web/css && pwd
+/Users/mac/linux-lab/projects/web/css
+
+$ cd ../js   (relative path, from the css folder)
+/Users/mac/linux-lab/projects/web/js
+
+$ cd /etc && pwd && ls | head -n 10
+/etc
+afpovertcp.cfg
+aliases
+aliases.db
+apache2
+asl
+asl.conf
+auto_home
+auto_master
+autofs.conf
+bashrc
+
+$ ls /var | head -n 10
+MobileSoftwareUpdate
+agentx
+at
+audit
+backups
+containers
+db
+dirs_cleaner
+empty
+folders
+
+$ ls /tmp | head -n 10
+com.apple.launchd.Bvyj1PLFvz
+powerlog
+
+$ tree -L 3 ~/linux-lab
+/Users/mac/linux-lab
+├── errors.txt
+├── fruits.txt
+├── fruits_backup.txt
+├── ls_output.txt
+├── notes.txt
+├── projects
+│   └── web
+│       ├── css
+│       └── js
+├── secret.txt
+└── unique_fruits.txt
+
+5 directories, 7 files

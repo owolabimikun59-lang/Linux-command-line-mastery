@@ -1,0 +1,56 @@
+$ ps aux | head -n 8
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+root               104  35.1  0.1 33705752   6420   ??  Ss    1Jan23   0:19.53 /usr/libexec/opendirectoryd
+_windowserver      134   3.1  0.6 36201984  49684   ??  Ss    1Jan23  18:49.99 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+mac               1023   2.6  0.6 34454944  47136   ??  S     7:04PM   0:28.43 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+mac                515   1.6  0.1 33716168  11920   ??  S     2Jan23   0:08.05 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+mac               1791   1.5 10.1 140963388 850868   ??  Ss    3:37AM   0:30.63 /Library/Apple/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+root               127   1.3  0.0 33659968   1836   ??  Ss    1Jan23   1:10.13 /usr/sbin/notifyd
+root                67   0.9  0.2 33787064  13116   ??  Ss    1Jan23   0:28.62 /usr/libexec/logd
+
+$ top -l 1 | head -n 12
+Processes: 471 total, 2 running, 469 sleeping, 1455 threads 
+2026/12/16 03:46:43
+Load Avg: 1.84, 1.80, 2.66 
+CPU usage: 5.81% user, 20.93% sys, 73.25% idle 
+SharedLibs: 413M resident, 82M data, 26M linkedit.
+MemRegions: 65390 total, 3491M resident, 73M private, 532M shared.
+PhysMem: 8160M used (1351M wired), 31M unused.
+VM: 16T vsize, 3153M framework vsize, 748528(0) swapins, 877565(0) swapouts.
+Networks: packets: 554236/639M in, 332355/50M out.
+Disks: 820734/11G read, 530193/10G written.
+
+PID   COMMAND          %CPU TIME     #TH   #WQ #PORTS MEM   PURG  CMPRS PGRP PPID STATE    BOOSTS    %CPU_ME %CPU_OTHRS UID FAULTS  COW    MSGSENT MSGRECV SYSBSD   SYSMACH   CSW      PAGEINS IDLEW   POWER INSTRS CYCLES USER                   #MREGS RPRVT VPRVT VSIZE KPRVT KSHRD
+
+$ df -h
+Filesystem       Size   Used  Avail Capacity iused     ifree %iused  Mounted on
+/dev/disk1s5s1  113Gi   14Gi   77Gi    16%  502388 806128720    0%   /
+devfs           186Ki  186Ki    0Bi   100%     644         0  100%   /dev
+/dev/disk1s4    113Gi  3.0Gi   77Gi     4%       4 806128720    0%   /System/Volumes/VM
+/dev/disk1s2    113Gi  258Mi   77Gi     1%     798 806128720    0%   /System/Volumes/Preboot
+/dev/disk1s6    113Gi  320Ki   77Gi     1%      16 806128720    0%   /System/Volumes/Update
+/dev/disk1s1    113Gi   17Gi   77Gi    19%  147065 806128720    0%   /System/Volumes/Data
+map auto_home     0Bi    0Bi    0Bi   100%       0         0  100%   /System/Volumes/Data/home
+
+$ vm_stat | head -n 8
+Mach Virtual Memory Statistics: (page size of 4096 bytes)
+Pages free:                                7830.
+Pages active:                            724650.
+Pages inactive:                          723716.
+Pages speculative:                          498.
+Pages throttled:                              0.
+Pages wired down:                        345813.
+Pages purgeable:                          24682.
+
+$ sysctl hw.memsize
+hw.memsize: 8589934592
+
+$ uptime
+ 3:46  up 4 days, 12:14, 2 users, load averages: 1.84 1.80 2.66
+
+$ sleep 60 & echo started PID $!; ps -p $! ; kill $!; echo killed
+started PID 1942
+  PID TTY           TIME CMD
+ 1942 ttys000    0:00.00 sleep 60
+killed
+

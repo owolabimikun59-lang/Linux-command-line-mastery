@@ -1,0 +1,12 @@
+Created base directory: /Users/mac/demo
+[04:01:04] Setup started on 2026-12-16 04:01:04
+[04:01:04] CREATED src
+[04:01:04] CREATED docs
+[04:01:04] CREATED tests
+[04:01:04] Finished. 3 new folder(s) created.
+---- Final structure ----
+total 8
+drwxr-xr-x  2 mac  staff   64 Dec 16 04:01 docs
+-rw-r--r--  1 mac  staff  166 Dec 16 04:01 setup.log
+drwxr-xr-x  2 mac  staff   64 Dec 16 04:01 src
+drwxr-xr-x  2 mac  staff   64 Dec 16 04:01 tests

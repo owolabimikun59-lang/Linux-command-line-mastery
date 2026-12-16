@@ -1,0 +1,8 @@
+total 16
+-rw-r--r--  1 mac  staff  39 Dec 16 03:45 fruits.txt
+-rw-r--r--  1 mac  staff  39 Dec 16 03:45 fruits_backup.txt
+-rw-r--r--  1 mac  staff   0 Dec 16 03:46 ls_output.txt
+-rw-r--r--  1 mac  staff   0 Dec 16 03:45 notes.txt
+drwxr-xr-x  3 mac  staff  96 Dec 16 03:45 projects
+-rw-------  1 mac  wheel   0 Dec 16 03:45 secret.txt
+appended line

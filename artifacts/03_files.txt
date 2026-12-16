@@ -1,0 +1,45 @@
+$ touch notes.txt fruits.txt old.txt
+
+$ printf 'apple\nbanana\napple\ncherry\nbanana\nmango\n' > fruits.txt
+
+$ cp fruits.txt fruits_backup.txt
+
+$ mv old.txt archive.txt
+
+$ cat fruits.txt
+apple
+banana
+apple
+cherry
+banana
+mango
+
+$ head -n 2 fruits.txt
+apple
+banana
+
+$ tail -n 2 fruits.txt
+banana
+mango
+
+$ find /Users/mac/linux-lab -name '*.txt'
+/Users/mac/linux-lab/notes.txt
+/Users/mac/linux-lab/fruits.txt
+/Users/mac/linux-lab/archive.txt
+/Users/mac/linux-lab/fruits_backup.txt
+
+$ grep 'apple' fruits.txt
+apple
+apple
+
+$ rm archive.txt
+
+$ rm -r projects/web/css
+
+$ ls -l
+total 16
+-rw-r--r--  1 mac  staff  39 Dec 16 03:45 fruits.txt
+-rw-r--r--  1 mac  staff  39 Dec 16 03:45 fruits_backup.txt
+-rw-r--r--  1 mac  staff   0 Dec 16 03:45 notes.txt
+drwxr-xr-x  3 mac  staff  96 Dec 16 03:45 projects
+

@@ -1,0 +1,21 @@
+$ touch secret.txt
+
+$ ls -l secret.txt
+-rw-r--r--  1 mac  staff  0 Dec 16 03:45 secret.txt
+
+$ chmod 600 secret.txt && ls -l secret.txt
+-rw-------  1 mac  staff  0 Dec 16 03:45 secret.txt
+
+$ chmod 755 /Users/mac/Downloads/linux-command-line-mastery/scripts/run_all_tasks_mac.sh && ls -l /Users/mac/Downloads/linux-command-line-mastery/scripts/run_all_tasks_mac.sh
+-rwxr-xr-x  1 mac  staff  3799 Dec 16 03:44 /Users/mac/Downloads/linux-command-line-mastery/scripts/run_all_tasks_mac.sh
+
+$ sudo chown root:wheel secret.txt && ls -l secret.txt
+-rw-------  1 root  wheel  0 Dec 16 03:45 secret.txt
+
+$ sudo chown $USER secret.txt && ls -l secret.txt
+-rw-------  1 mac  wheel  0 Dec 16 03:45 secret.txt
+
+$ whoami && id
+mac
+uid=501(mac) gid=20(staff) groups=20(staff),12(everyone),61(localaccounts),79(_appserverusr),80(admin),81(_appserveradm),98(_lpadmin),33(_appstore),100(_lpoperator),204(_developer),250(_analyticsusers),395(com.apple.access_ftp),398(com.apple.access_screensharing),399(com.apple.access_ssh),400(com.apple.access_remote_ae),701(com.apple.sharepoint.group.1)
+

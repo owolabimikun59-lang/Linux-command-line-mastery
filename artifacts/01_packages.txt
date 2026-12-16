@@ -1,0 +1,28 @@
+Version: 2.12.7
+--->  Fetching archive for tree
+Attempting to fetch https://packages.macports.org/tree/tree-2.3.2_0.darwin_21.x86_64.tbz2
+Attempting to fetch https://packages.macports.org/tree/tree-2.3.2_0.darwin_21.x86_64.tbz2.sig
+--->  Installing tree @2.3.2_0
+--->  Activating tree @2.3.2_0
+--->  Cleaning tree
+--->  Computing dependencies for htop
+--->  Dependencies to be installed: ncurses
+--->  Fetching archive for ncurses
+Attempting to fetch https://packages.macports.org/ncurses/ncurses-6.6_0.darwin_21.x86_64.tbz2
+Attempting to fetch https://packages.macports.org/ncurses/ncurses-6.6_0.darwin_21.x86_64.tbz2.sig
+--->  Installing ncurses @6.6_0
+--->  Activating ncurses @6.6_0
+--->  Cleaning ncurses
+--->  Fetching archive for htop
+--->  Installing htop @3.5.3_0
+--->  Activating htop @3.5.3_0
+--->  Cleaning htop
+--->  Updating database of binaries
+--->  Scanning binaries for linking errors
+--->  No broken files found.
+--->  No broken ports found.
+/opt/local/bin/tree
+/opt/local/bin/htop
+The following ports are currently installed:
+  htop @3.5.3_0 (active)
+  tree @2.3.2_0 (active)
